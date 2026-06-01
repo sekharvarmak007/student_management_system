@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Student Management System
 
 A **production-ready, full-stack** Student Management System built with Java 21 + Spring Boot 3 backend and React 18 + TypeScript frontend.
@@ -160,3 +161,6 @@ See `.env.example` for all configurable values.
 | `JWT_EXPIRATION` | `900000` | Access token TTL (ms) — 15 min |
 | `JWT_REFRESH_EXPIRATION` | `604800000` | Refresh token TTL (ms) — 7 days |
 | `CORS_ALLOWED_ORIGINS` | `http://localhost:5173` | Allowed CORS origins |
+=======
+# student_management_system
+>>>>>>> 47edd346114db6d1977509d51df1ca6ae95dd3fa
